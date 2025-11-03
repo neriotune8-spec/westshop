@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - ADMIN_KEY=mudar_este_seguro_token
+      - WHATSAPP_PHONE=258879459513
+    volumes:
+      - ./db:/app/db
+      - ./public:/app/public

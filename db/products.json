@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Camisola Tradicional",
+    "price": 1200,
+    "desc": "Feita \u00e0 m\u00e3o, tamanho M"
+  },
+  {
+    "id": 2,
+    "title": "Caixa de Temperos (5x)",
+    "price": 350,
+    "desc": "Variedade de temperos para cozinha"
+  }
+]
